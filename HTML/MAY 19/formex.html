@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forms in html</title>
+    <style>
+        /* This keeps your background color, but limits the width so it doesn't stretch across the whole screen */
+        div.form_ex {
+            background-color: bisque;
+            padding: 10px;
+            /* width: 300px; Gives the fields a uniform, neat width */
+            border-radius: 4px;
+        }
+
+        /* This targets the form wrapper to center its contents */
+        form.form_ex {
+            display: flex;
+            flex-direction: column;   /* Stacks the divs vertically */
+            align-items: center;       /* Centers the divs horizontally in the middle */
+            justify-content: center;
+            gap: 15px;                /* Adds clean spacing between the blocks (you can remove <br> tags now) */
+            margin-top: 50px;         /* Pushes the form down slightly from the H1 heading */
+        }
+
+        /* Makes sure the submit button div doesn't stretch to 300px wide */
+        div.form_ex:last-of-type {
+            background-color: transparent; /* Removes background color block from button if desired */
+            width: auto; 
+        }
+    </style>
+</head>
+<body>
+    <h1>forms</h1>
+     <form action="" method="post" class="form_ex">
+        <div class="form_ex">
+            <label for="orders">enter your orders :</label>
+            <input type="text" name="orders" required />
+        </div>
+        
+        <div class="form_ex">
+            <label for="count">enter count of the orders :</label>
+            <input type="number" name="count of orders" required />
+        </div>
+        
+        <div class="form_ex">
+            <button type="submit">submit</button>
+        </div>
+     </form>
+</body>
+</html>

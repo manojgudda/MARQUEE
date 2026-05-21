@@ -1,0 +1,43 @@
+     body{
+        background-color: black;
+        }       
+       nav{
+            background-color: white;
+            color: black
+
+        }
+
+        div{
+            background-color: white;
+            padding:25px;
+            border-radius: 25px;
+            align-items: center;
+        }
+        .img_container {
+        display: flex;
+         justify-content: center;  /*Aligns horizontally  */
+         align-items: center;    /* Aligns vertically (if container has height*/
+        display: block;
+        margin: 0 auto;
+
+        }
+
+        .footer{
+
+            text-align: center;
+            background-color: white;
+            color: black;
+            padding: auto;
+            border-radius: 25px;
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            
+            /* Optional: Keeps it centered if your footer has max-width/margins */
+            box-sizing: border-box; 
+            margin-bottom: 10px;
+        }
+        ol{
+            color: white;
+        }

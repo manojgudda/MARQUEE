@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>tabel_ex2</title>
+    <style>
+      table {
+        border: 2px solid black;
+        border-collapse: collapse;
+      }
+      caption {
+        border: 2px solid black;
+        padding-bottom: 2px;
+      }
+      td,
+      th {
+        font-family: cursive;
+        padding: 10px;
+        border: 1px solid red;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <span>
+        <table>
+          <caption>
+            students time table
+          </caption>
+          <thead>
+            <th>time</th>
+            <th>8:00 - 8:30</th>
+            <th>8:30 - 9:30</th>
+            <th>9:30 - 10:30</th>
+            <th>10:30 - 11:00</th>
+            <th>11:00 - 12:00</th>
+            <th>12:00 - 01:00</th>
+          </thead>
+          <tbody>
+            <tr>
+              <td>monday</td>
+              <td rowspan="6">assembly</td>
+              <td>maths</td>
+              <td>social science</td>
+              <td rowspan="6">break</td>
+              <td>computer</td>
+              <td>english</td>
+            </tr>
+            <tr>
+              <td>tuesday</td>
+              <td>science</td>
+              <td>hindi</td>
+              <td>maths</td>
+              <td>english</td>
+            </tr>
+            <tr>
+              <td>wednesday</td>
+              <td>maths</td>
+              <td>creative arts</td>
+
+              <td>computer</td>
+              <td>social science</td>
+            </tr>
+            <tr>
+              <td>thrusday</td>
+              <td>maths</td>
+              <td>science</td>
+              <td>computer</td>
+              <td>hindi</td>
+            </tr>
+            <tr>
+              <td>friday</td>
+              <td>maths</td>
+              <td>english</td>
+              <td>creative arts</td>
+              <td>social science</td>
+            </tr>
+            <tr>
+              <td>saturday</td>
+              <td>social science</td>
+              <td>hindi</td>
+              <td>maths</td>
+              <td>science</td>
+            </tr>
+            <tr>
+              <td colspan="7" style="text-align: center">this is the min</td>
+            </tr>
+          </tbody>
+        </table>
+      </span>
+    </main>
+  </body>
+</html>

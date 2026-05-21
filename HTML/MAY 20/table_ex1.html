@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>table_ex1</title>
+    <style>
+      caption {
+        font-size: 25px;
+      }
+      table {
+        border: 2px solid black;
+        border-collapse: collapse;
+      }
+      /* tr{
+            border: 1px solid blue;
+        } */
+      td,
+      th {
+        font-family: cursive;
+        padding: 10px;
+        border: 1px solid red;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <span>
+        <div>
+          <table>
+            <caption>
+              employee jathakam
+            </caption>
+            <thead>
+              <tr>
+                <th>emp name</th>
+                <th>emp id</th>
+                <th>emp position</th>
+                <th>branch</th>
+                <th>timings</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>jai balaya</td>
+                <td>123</td>
+                <td>tester</td>
+                <td>borabanda</td>
+                <td
+                  rowspan="4"
+                  style="vertical-align: middle; text-align: center">
+                  8:00pm
+                </td>
+              </tr>
+              <tr>
+                <td>jai balaya</td>
+                <td>123</td>
+                <td>tester</td>
+                <td>borabanda</td>
+              </tr>
+              <tr>
+                <td>jai balaya</td>
+                <td>123</td>
+                <td>tester</td>
+                <td>borabanda</td>
+              </tr>
+              <tr>
+                <td>jai balaya</td>
+                <td>123</td>
+                <td>tester</td>
+                <td>borabanda</td>
+              </tr>
+              <tr></tr>
+            </tbody>
+          </table>
+        </div>
+      </span>
+    </main>
+  </body>
+</html>

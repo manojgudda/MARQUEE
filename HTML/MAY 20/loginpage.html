@@ -1,0 +1,71 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>login page</title>
+        <style>
+            nav{
+                margin-bottom: 10px;
+            }
+            div.form_ex{
+                background-color: bisque;
+                margin: 10px;
+                padding: 10px;
+                border-radius: 4px;
+            }
+            form.form_ex {
+            display: flex;
+            flex-direction: column;   /* Stacks the divs vertically */
+            align-items: center;       /* Centers the divs horizontally in the middle */
+            justify-content: center;
+            gap: 15px;                /* Adds clean spacing between the blocks (you can remove <br> tags now) */
+            margin-bottom: 50px;         /* Pushes the form down slightly from the H1 heading */
+            }
+            span.form_holder{
+                /* padding-bottom: 25px; */
+              background-color: aquamarine;  
+              display: flex;
+              flex-direction: column;
+              align-items: center;
+              justify-content: center;
+              gap: 15px;
+              margin-left: 35%;
+              margin-right: 35%;
+            }
+            th{
+                column-gap: 10px;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <nav>
+                YOYO
+            </nav>
+        </header>
+
+        <main>
+            <span class="form_holder">
+                
+                <h2 style=""><i>YOYO - SCHOOL</i></h2>
+            <form action=""method="post" class="form_ex">
+            <div class="form_ex">
+                <label for="username">enter your username</label>
+                <input type="text" placeholder="manojkumar" required>
+            </div>
+            <div class="form_ex">
+                <label for="password">password</label>
+                <input type="password" required>
+            </div>
+            <div>
+                <button type="submit">submit</button>
+            </div>
+            </form>
+            </span>
+
+            
+        </main>
+        
+    </body>
+    </html>
