@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AMAZON</title>
+    <style>
+        .god_div{
+            border: 1px solid black;
+            padding: 5px;
+            background-color:cadetblue;
+            box-sizing : border-box;
+        }
+        .header-nav{
+            background-color:#2162a1;
+            padding: 1rem;
+            border: 1px solid black;
+            font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            display: flex; 
+        }
+        nav{
+            background-color:#2162a1;
+            display: flex;
+            border: 1px solid black;
+            justify-content:bottom;
+            padding: 0.5rem;
+            background-color: white;
+            font-size:small;
+            gap:5px;
+            flex-wrap: wrap;
+            box-sizing: border-box;
+        }
+        .search{
+            /* background-color: rgb(187, 187, 89); */
+            display: flex;
+            margin: 1rem;
+            justify-content: center;
+            align-items: center;
+            border-radius: 15px;
+        }
+        #search-button{
+            width:50px;
+            height:40px;
+        }
+        #search-placeholder{
+            width:300px;
+            height:35px;
+        }
+        .location{
+            display: flex;
+          flex-direction: column;
+            margin-left: 1rem;
+        }
+        #pincode{
+            font-size: small;
+        }
+
+        footer{
+            display: flex;
+            justify-content: center;
+            background-color:#2162a1;
+            padding: 1rem;
+            border: 1px solid black;
+            font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            text-align: center;
+        }
+        .main_container{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 400px;
+            border: 1px solid black;
+            gap: 10rem;
+        }
+        .card{
+            border-radius:10px;
+            background-color:brown;
+            width: 200px;
+            height: 300px;
+            border: 1px solid black;
+            margin: 1rem;
+            text-align: center;
+            justify-content: center;
+            display: flex;
+            align-items: center;
+        }
+        .empty_container{
+            width: 200px;
+            height: 200px;
+            border: 1px solid black;
+            margin: 1rem;
+        }
+        .account{
+            display: flex;
+            gap: 0.5em;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .list_countries{
+            margin: 1rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="god_div">
+            <header>
+        <nav class="header-nav">
+            <h2>Amazon</h2>
+        <div class="location">
+            <!-- <pre>Deliver to India
+update location
+            </pre> -->
+            <p id="pincode">Deliver to India - vadodara - 391760
+                <br>
+                update location
+            </p>
+        </div>
+        <div class="search">
+            <input type="text" placeholder="Search Amazon"class="search_items" id="search-placeholder">
+            <button type="submit" class="search_items" id="search-button">?</button>
+        </div>
+        <div class="list_countries">
+         <select name="country" id="country" >
+            <option value="india">India</option>
+            <option value="usa">USA</option>
+            <option value="uk">UK</option>
+            <option value="australia">Australia</option>
+            <option value="canada">Canada</option>
+         </select>
+        </div>
+        <div class="account">
+            <p> <a href="#">Hello, Sign in</a>
+                <br>
+                <!-- <button class="list-button"> -->
+                    <select id="account" name="account">
+                    <option value="account">Account & Lists</option>
+                    <option value="orders">Orders</option>
+                    <option value="recommendations">Recommendations</option>
+                    <option value="prime">Prime Membership</option>
+                    <option value="sell">Sell on Amazon</option>
+                    <option value="business">Amazon Business</option>
+                    <option value="registry">Registry</option>
+                    <option value="giftcards">Gift Cards</option>
+                    <option value="help">Help</option>
+                </select>
+            <!-- </button> -->
+                
+            </p></div>
+        </nav>
+         <nav class="sub-nav">
+            <a href="#">All</a>
+            <a href="#">Fresh</a>
+            <a href="#">MX Player</a>
+            <a href="#">Sell</a>
+            <a href="#">Bestsellers</a>
+            <a href="#">Mobiles</a>
+            <a href="#">Today's Deals</a>
+            <a href="#">New Releases</a>
+            <a href="#">Customer Service</a>
+            <a href="#">Prime— Amazon Pay</a>
+            <a href="#">Electronics</a>
+            <a href="#">Fashion</a>
+            <a href="#">Home & Kitchen</a>
+            <a href="#">Computers</a>
+            <a href="#">Toys & Games</a>
+            <a href="#">Books</a>
+            <a href="#">Gift Cards</a>
+        </nav>
+    </header>
+       
+        <main>
+            <div class="main-content">
+                <div class="empty_container"></div>
+                <div class="main_container">
+                    <span class="card" id="card1">1`</span>
+                    <span class="card" id="card2">2</span>
+                    <span class="card" id="card3">3</span>
+                    <span class="card" id="card4">4</span>
+                </div>
+            </div>
+        </main>
+        <footer>
+            copyright @ 1996-2024, Amazon.com, Inc. or its affiliates
+        </footer>
+    </div>
+</body>
+</html>
