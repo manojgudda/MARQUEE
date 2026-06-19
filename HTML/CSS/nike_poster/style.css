@@ -1,0 +1,97 @@
+body{
+    background-color:black;
+    box-sizing: border-box;
+}
+.cards_holder{
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 20px;
+}
+.card{
+    /* background-color:white; */
+    border: 5px solid rgb(248, 247, 247, 0.21);
+    width: 250px;
+    height: 350px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+#card1{
+
+    margin:10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* position: relative; */
+}
+#card1_img1{
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+        display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card1_img{
+    width: 220px;
+    height: 200px;
+    border-radius: 10px;
+    position: absolute;
+    
+    top: 20px;
+    left: 15px;
+    /* bottom: 10px; */
+    /* right: 100px; */
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* flex-direction: column; */
+}
+.card1_details{
+
+    /* font-size: 15px; */
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: absolute;
+    /* gap: 10px; */
+    top: 235px;
+    left: 35px;
+}
+.add_button{
+    width: 200px;
+    height: 30px;
+    background-color:cornflowerblue;
+    border: 2px solid black;
+    border-radius: 5px;
+    position: absolute;
+    bottom: 20px;
+    left: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.details_name{
+ margin: 0;
+ font-family: "Helvetica Now Text", Helvetica, Arial, sans-serif;
+ 
+}
+.details_price{
+    margin: 0;
+    font-family: "Helvetica Now Text", Helvetica, Arial, sans-serif;
+}
+#card1_bg{
+    width: 250px;
+    height: 350px;
+    border-radius: 10px;
+    position: absolute;
+    top: 0;
+    left: 0;
+}

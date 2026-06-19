@@ -1,233 +1,366 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>flipkart</title>
-    <link rel="stylesheet" href="Style.css">
-    
+    <link rel="stylesheet" href="Style.css" />
 
-<script src="https://kit.fontawesome.com/880ebd7edb.js" crossorigin="anonymous"></script>
-    
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <script
+      src="https://kit.fontawesome.com/880ebd7edb.js"
+      crossorigin="anonymous"
+    ></script>
 
-</head>
-<body>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
     <div class="main">
-        <div class="content">
-            <nav class="navbar_logo">
-                <div class="nav-left">
-                <div class="nav-item" id="logo_flipkart">
-                    <img alt="Image" class aria-busy="false" data-highres-loaded="false" loading="lazy" fetchpriority="auto" height="22" width="25.666666666666668" srcset="https://rukminim2.flixcart.com/fk-p-flap/26/22/image/d2ecfddf891a3922.png?q=80 1x, https://rukminim2.flixcart.com/fk-p-flap/52/44/image/d2ecfddf891a3922.png?q=60 2x," src="https://rukminim2.flixcart.com/fk-p-flap/52/44/image/d2ecfddf891a3922.png?q=90" style="filter: none; opacity: 1; transition: filter 0.5s ease-in-out, opacity 0.5s ease-in-out; width: 100%; height: 100%; margin: auto; object-fit: contain; aspect-ratio: 7 / 6;">
-                    <img alt="Image" class aria-busy="false" data-highres-loaded="false" loading="lazy" fetchpriority="auto" height="18" width="46" srcset="https://rukminim1.flixcart.com/fk-p-flap/46/18/image/31f7e3af490c225f.png?q=80 1x, https://rukminim1.flixcart.com/fk-p-flap/92/36/image/31f7e3af490c225f.png?q=60 2x," src="https://rukminim1.flixcart.com/fk-p-flap/92/36/image/31f7e3af490c225f.png?q=90" style="filter: none; opacity: 1; transition: filter 0.5s ease-in-out, opacity 0.5s ease-in-out; width: 100%; height: 100%; margin: auto; object-fit: contain; aspect-ratio: 23 / 9;">
-                </div>
-                <div class="nav-item" id="logo_travel">
-
-                    <img src="travel.png" alt="travel logo" id="travel_icon"> 
-                    <img src ="travel_icon_name.png" alt="travel logo name" id="travel_icon_name">
-                </div>
-                </div>
-                <div class="nav-right">
-                    <img src="pngwing.com (1).png" alt="location icon" id="location_icon">
-                    <p>Location not set</p>
-                    <a href="#" class="nav-item" > set delivery location</a>
-                </div>
-            </nav>
-            <nav  class="search_navbar">
-                <div class="search_right">
-                    <img src="magnifying-glass-solid.png" alt="magnifying glass" class="search_icon" id="magnifing_glass_icon">
-                    <input type="text" placeholder="Search for products, brands and more" class="search_input">
-                </div>
-                <div class="search_left">
-                    <div class="login_div">
-                        <div class="login_icon">
-                            <img src="circle-user.png" alt="user icon" id="user_icon">
-                        </div>
-                        <div> <p>Login </p></div>
-                        <div class="drop_down">
-                        <img src="drop_down.png" alt="cart dropdown" id="login_dropdown" class="drop_down">
-                        </div>
-                    </div>
-                    <div class="more_div">
-                        <div class="more_icon">
-                            <img src="more.png" alt="more icon" id="more_icon">
-                        </div>
-                        <div><p>More</p></div>
-                        <div class="drop_down">
-                        <img src="drop_down.png" alt="cart dropdown" id="more_dropdown" class="drop_down">
-                        </div>
-                        
-                    </div>
-                    <div class="cart_div">
-                        <div class="cart_icon">
-                            <img src="cart-icon.png" alt="cart icon" id="cart_icon">
-                        </div>
-                        <div> <p>Cart</p></div>
-                        <div class="drop_down">
-                        <!-- <img src="drop_down.png" alt="cart dropdown" id="cart_dropdown" class="drop_down"> -->
-                        </div>
-                    </div>
-                </div>
-            </nav>
-            <nav class="nav_menu">
-                <div class="nav-item" id="for_you">
-                    <div><i class="fa-solid fa-person-chalkboard" id="for_you_icon"></i></div>
-                    <div id="for_you_p"><p>for you</p></div>
-                    </div>
-                <div class="nav-item" id ="fashion"> 
-                    <div><i class="fa-solid fa-shirt" id="fashion_icon"></i></div>
-                    <div id="fashion_p"><p>Fashion</p></div>
-                 </div>
-                <div class="nav-item">
-                    <div ><i class="fa-solid fa-mobile" id="mobiles_icon"></i></div>
-                    <div id="mobiles_p"><p>Mobiles</p></div>
-                </div>
-                <div class="nav-item">
-                    <div><i class="fa-solid fa-face-smile" id="beauty_icon"></i></div>
-                    <div id="beauty_p"><p>Beauty</p></div>
-                </div>
-                <div class="nav-item"> 
-                    <div><i class="fa-solid fa-display" id="electronics_icon"></i></div>
-                    <div id="electronics_p"><p>Electronics</p></div>
-                 </div>
-                <div class="nav-item">
-                    <div><i class="fa-solid fa-house" id="home_icon"></i></div>
-                    <div id="home_p"><p>Home</p></div>
-                </div>
-                <div class="nav-item">
-                    <div><i class="fa-solid fa-blender" id="appliances_icon"></i></div>
-                    <div id="appliances_p"><p>Appliances</p></div>
-                </div>
-                <div class="nav-item">
-                    <div><i class="fa-solid fa-baby" id="toys_babies_icon"></i></div>
-                    <div id="toys_babies_p"><p>Toys & Babies</p></div>
-                </div>
-                <div class="nav-item">
-                    <div><i class="fa-solid fa-utensils" id="food_health_icon"></i></div>
-                    <div id="food_health_p"><p>Food & Health</p></div>
-                </div>
-                <div class="nav-item">
-                    <div><i class="fa-solid fa-car" id="auto_accessories_icon"></i></div>
-                    <div id="auto_accessories_p"><p>Auto Accessories</p></div>
-                </div>
-                <div class="nav-item">
-                    <div><i class="fa-solid fa-motorcycle" id="wheelers_icon"></i></div>
-                    <div id="wheelers_p"><p>2 Wheelers</p></div>
-                </div>
-                <div class="nav-item">
-                    <div><i class="fa-solid fa-dumbbell" id="sports_fitness_icon"></i></div>
-                    <div id="sports_fitness_p"><p>Sports Fitness</p></div>
-                </div>
-                <div class="nav-item">
-                    <div><i class="fa-solid fa-book" id="books_media_icon"></i></div>
-                    <div id="books_media_p"><p>Books Media</p></div>
-                </div>
-                <div class="nav-item">
-                    <div><i class="fa-solid fa-couch" id="furniture_icon"></i></div>
-                    <div id="furniture_p"><p>Furniture</p></div>
-                </div>
-            </nav>
-            <div class="content_box_row1">
-                
-                <div class="content_box" id="content_box1"> 
-                    
-                    <img src="https://rukminim2.flixcart.com/fk-p-flap/3200/1560/image/f2a125cd24b562d9.jpg?q=60" alt="gradiant image" id="gradiant_img1">
-                    <!-- <div id="content_box1_text">BOX 1</div> -->
-                </div>
-                <div class="content_box" id="content_box2"> 
-                    <img src="https://rukminim2.flixcart.com/fk-p-flap/3200/1560/image/052ab1594c9c31a3.jpg?q=60" alt="gradiant image" id="gradiant_img1">
-                    <!-- <div id="content_box2_text">BOX 2</div> -->
-                </div>
-                <div class="content_box" id="content_box3"> 
-                    <img src="https://rukminim2.flixcart.com/fk-p-flap/3200/1560/image/456530f0658e8d40.png?q=60" alt="gradiant image" id="gradiant_img1">
-                    <!-- <div id="content_box3_text">BOX 3</div> -->
-                </div>
+      <div class="content">
+        <nav class="navbar_logo">
+          <div class="nav-left">
+            <div class="nav-item" id="logo_flipkart">
+              <img
+                alt="Image"
+                class
+                aria-busy="false"
+                data-highres-loaded="false"
+                loading="lazy"
+                fetchpriority="auto"
+                height="22"
+                width="25.666666666666668"
+                srcset="
+                  https://rukminim2.flixcart.com/fk-p-flap/26/22/image/d2ecfddf891a3922.png?q=80 1x,
+                  https://rukminim2.flixcart.com/fk-p-flap/52/44/image/d2ecfddf891a3922.png?q=60 2x
+                "
+                src="https://rukminim2.flixcart.com/fk-p-flap/52/44/image/d2ecfddf891a3922.png?q=90"
+                style="
+                  filter: none;
+                  opacity: 1;
+                  transition:
+                    filter 0.5s ease-in-out,
+                    opacity 0.5s ease-in-out;
+                  width: 100%;
+                  height: 100%;
+                  margin: auto;
+                  object-fit: contain;
+                  aspect-ratio: 7 / 6;
+                "
+              />
+              <img
+                alt="Image"
+                class
+                aria-busy="false"
+                data-highres-loaded="false"
+                loading="lazy"
+                fetchpriority="auto"
+                height="18"
+                width="46"
+                srcset="
+                  https://rukminim1.flixcart.com/fk-p-flap/46/18/image/31f7e3af490c225f.png?q=80 1x,
+                  https://rukminim1.flixcart.com/fk-p-flap/92/36/image/31f7e3af490c225f.png?q=60 2x
+                "
+                src="https://rukminim1.flixcart.com/fk-p-flap/92/36/image/31f7e3af490c225f.png?q=90"
+                style="
+                  filter: none;
+                  opacity: 1;
+                  transition:
+                    filter 0.5s ease-in-out,
+                    opacity 0.5s ease-in-out;
+                  width: 100%;
+                  height: 100%;
+                  margin: auto;
+                  object-fit: contain;
+                  aspect-ratio: 23 / 9;
+                "
+              />
             </div>
+            <div class="nav-item" id="logo_travel">
+              <img alt="Image" class aria-busy="false" data-highres-loaded="false" loading="lazy" fetchpriority="auto" height="22" width="29.333333333333332" srcset="https://rukminim2.flixcart.com/fk-p-flap/29/22/image/7ab4040af860941d.png?q=80 1x, https://rukminim2.flixcart.com/fk-p-flap/58/44/image/7ab4040af860941d.png?q=60 2x," src="https://rukminim2.flixcart.com/fk-p-flap/58/44/image/7ab4040af860941d.png?q=90" style="filter: none; opacity: 1; transition: filter 0.5s ease-in-out, opacity 0.5s ease-in-out; width: 100%; height: 100%; margin: auto; object-fit: contain; aspect-ratio: 4 / 3;">
+              <img alt="Image" class aria-busy="false" data-highres-loaded="false" loading="lazy" fetchpriority="auto" height="18" width="36.25" srcset="https://rukminim2.flixcart.com/fk-p-flap/36/18/image/5a9ff48eef96b876.png?q=80 1x, https://rukminim2.flixcart.com/fk-p-flap/72/36/image/5a9ff48eef96b876.png?q=60 2x," src="https://rukminim2.flixcart.com/fk-p-flap/72/36/image/5a9ff48eef96b876.png?q=90" style="filter: none; opacity: 1; transition: filter 0.5s ease-in-out, opacity 0.5s ease-in-out; width: 100%; height: 100%; margin: auto; object-fit: contain; aspect-ratio: 145 / 72;">
+            </div>
+          </div>
+          <div class="nav-right">
+            <i class="fa-solid fa-location-dot" id="location_icon"></i>
+            <p>Location not set</p>
+            <a href="#" class="nav-item"> set delivery location</a>
+          </div>
+        </nav>
+        <nav class="search_navbar">
+          <div class="search_right">
+            <i class="fa-solid fa-magnifying-glass" id="magnifing_glass_icon"></i>
+
+            <input
+              type="text"
+              placeholder="Search for products, brands and more"
+              class="search_input"
+            />
+          </div>
+          <div class="search_left">
+            <div class="login_div">
+              <div class="login_icon">
+                <i class="fa-regular fa-circle-user" id="user_icon"></i>
+              </div>
+              <div><p>Login</p></div>
+              <div class="drop_down">
+                <i
+                  class="fa-solid fa-angle-down"
+                  id="login_dropdown"
+                  class="drop_down"
+                ></i>
+              </div>
+            </div>
+            <div class="more_div">
+              <div class="more_icon">
+                <i class="fa-solid fa-layer-group" id="more_icon"></i>
+              </div>
+              <div><p>More</p></div>
+              <div class="drop_down">
+                <i
+                  class="fa-solid fa-angle-down"
+                  id="login_dropdown"
+                  class="drop_down"
+                ></i>
+              </div>
+            </div>
+            <div class="cart_div">
+              <div class="cart_icon">
+                <i class="fa-solid fa-cart-shopping" id="cart_icon"></i>
+              </div>
+              <div><p>Cart</p></div>
+              <div class="drop_down">
+                <!-- <i class="fa-solid fa-angle-down" id="login_dropdown" class="drop_down"></i> -->
+              </div>
+            </div>
+          </div>
+        </nav>
+        <nav class="nav_menu">
+          <div class="nav-item" id="for_you">
+            <div>
+              <i class="fa-solid fa-person-chalkboard" id="for_you_icon"></i>
+            </div>
+            <div id="for_you_p"><p>for you</p></div>
+          </div>
+          <div class="nav-item" id="fashion">
+            <div><i class="fa-solid fa-shirt" id="fashion_icon"></i></div>
+            <div id="fashion_p"><p>Fashion</p></div>
+          </div>
+          <div class="nav-item">
+            <div><i class="fa-solid fa-mobile" id="mobiles_icon"></i></div>
+            <div id="mobiles_p"><p>Mobiles</p></div>
+          </div>
+          <div class="nav-item">
+            <div><i class="fa-solid fa-face-smile" id="beauty_icon"></i></div>
+            <div id="beauty_p"><p>Beauty</p></div>
+          </div>
+          <div class="nav-item">
+            <div><i class="fa-solid fa-display" id="electronics_icon"></i></div>
+            <div id="electronics_p"><p>Electronics</p></div>
+          </div>
+          <div class="nav-item">
+            <div><i class="fa-solid fa-house" id="home_icon"></i></div>
+            <div id="home_p"><p>Home</p></div>
+          </div>
+          <div class="nav-item">
+            <div><i class="fa-solid fa-blender" id="appliances_icon"></i></div>
+            <div id="appliances_p"><p>Appliances</p></div>
+          </div>
+          <div class="nav-item">
+            <div><i class="fa-solid fa-baby" id="toys_babies_icon"></i></div>
+            <div id="toys_babies_p"><p>Toys & Babies</p></div>
+          </div>
+          <div class="nav-item">
+            <div>
+              <i class="fa-solid fa-utensils" id="food_health_icon"></i>
+            </div>
+            <div id="food_health_p"><p>Food & Health</p></div>
+          </div>
+          <div class="nav-item">
+            <div>
+              <i class="fa-solid fa-car" id="auto_accessories_icon"></i>
+            </div>
+            <div id="auto_accessories_p"><p>Auto Accessories</p></div>
+          </div>
+          <div class="nav-item">
+            <div><i class="fa-solid fa-motorcycle" id="wheelers_icon"></i></div>
+            <div id="wheelers_p"><p>2 Wheelers</p></div>
+          </div>
+          <div class="nav-item">
+            <div>
+              <i class="fa-solid fa-dumbbell" id="sports_fitness_icon"></i>
+            </div>
+            <div id="sports_fitness_p"><p>Sports Fitness</p></div>
+          </div>
+          <div class="nav-item">
+            <div><i class="fa-solid fa-book" id="books_media_icon"></i></div>
+            <div id="books_media_p"><p>Books Media</p></div>
+          </div>
+          <div class="nav-item">
+            <div><i class="fa-solid fa-couch" id="furniture_icon"></i></div>
+            <div id="furniture_p"><p>Furniture</p></div>
+          </div>
+        </nav>
+        <div class="content_box_row1">
+          <div class="content_box_row_1" id="content_box1">
+            <img
+              src="https://rukminim2.flixcart.com/fk-p-flap/3200/1560/image/f2a125cd24b562d9.jpg?q=60"
+              alt="gradiant image"
+              id="gradiant_img1"
+            />
+          </div>
+          <div class="content_box_row_1" id="content_box2">
+            <img
+              src="https://rukminim2.flixcart.com/fk-p-flap/3200/1560/image/052ab1594c9c31a3.jpg?q=60"
+              alt="gradiant image"
+              id="gradiant_img1"
+            />
+          </div>
+          <div class="content_box_row_1" id="content_box3">
+            <img
+              src="https://rukminim2.flixcart.com/fk-p-flap/3200/1560/image/456530f0658e8d40.png?q=60"
+              alt="gradiant image"
+              id="gradiant_img1"
+            />
+          </div>
         </div>
+        <div class="content_box_row2">
+          <div class="content_box_row2_top_half">
+            <p>Shop for cool summer</p>
+          </div>
+
+          <div class="content_box_row2_bottom_half">
+            <div class="content_box_row2_bottom_half_content_box">
+              <div id="content_box_row2_bottom_half_content_box1">BOX 1</div>
+              <div id="content_box_row2_bottom_half_content_box2">BOX 2</div>
+              <div id="content_box_row2_bottom_half_content_box3">BOX 3</div>
+              <div id="content_box_row2_bottom_half_content_box4">BOX 4</div>
+            </div>
+          </div>
+          <!-- <div></div>
+        <div></div>
+        <div></div> -->
+        </div>
+        <div class="content_box_row3">
+          <div class="content_box_row3_top_half">
+            <p>Shop for cool summer</p>
+          </div>
+
+          <div class="content_box_row3_bottom_half">
+            <div class="content_box_row3_bottom_half_content_box">
+              <div id="content_box_row3_bottom_half_content_box1">BOX 1</div>
+              <div id="content_box_row3_bottom_half_content_box2">BOX 2</div>
+              <div id="content_box_row3_bottom_half_content_box3">BOX 3</div>
+              <div id="content_box_row3_bottom_half_content_box4">BOX 4</div>
+            </div>
+          </div>
+          <!-- <div></div>
+        <div></div>
+        <div></div> -->
+        </div>
+
+        <!-- content -->
+      </div>
+      <!-- main  -->
     </div>
 
-        <div>
-            
-        </div>
-
-
-
-
-
-
-
-        
     <footer class="footer" id="footer">
-        <div class="footer_above" id="footer_above_div">
-            <div class="footer_content" id="about">
-                <div><h3>About </h3></div>
-                <div>Contact Us</div>
-                <div>About Us</div>
-                <div>Careers</div>
-                <div>Flipkart Stories</div>
-                <div>Press</div>
-                <div>Corporate Information</div>
-            </div>
-            <div class="footer_content" id="group_companies">
-                <div><h3>GROUP COMPANIES</h3></div>
-                <div>Myntra</div>
-                <div>cleartrip</div>
-                <div>shopsy</div>
-
-            </div>
-            <div class="footer_content" id="help">
-                <div><h3>HELP</h3></div>
-                <div>Payments</div>
-                <div>Shipping</div>
-                <div>Returns & Refunds</div>
-                <div>FAQ</div>
-            </div>
-            <div class="footer_content" id="consumer_policy">
-                <div><h3>CONSUMER POLICY</h3></div>
-                <div>Cancellation & Returns</div>
-                <div>Terms Of Service</div>
-                <div>Returns & Refunds</div>
-                <div>EPR</div>
-                <div>FSSAI Food Safety Connect</div>
-            </div>
-            <div class="footer_content" id="Mail_us">
-                <div class="mail_above">
-                <div><h3>MAIL US</h3></div>
-                <div><p>Buildngs Alyssa, Begonia &
-                        Clove Embassy Tech Vi"age,
-                        Outer Ring Road, Devarabeesanaha"i Vilager
-                        Bengaluru. 560103.
-                        Kunataka. India</p></div>
-                </div>
-                <div class="mail_below">
-                    <div>  <h3>SOCIAL </h3></div>
-                    <div class="social_icons_div">
-                        <div>                            <i class="fa-brands fa-facebook-f" class="social_icons" id="facebook"></i></div>
-                            <div><i class="fa-brands fa-instagram" class="social_icons" id="instagram"></i></div>
-                            <div><i class="fa-brands fa-x-twitter" class="social_icons" id="twitter"></i></div>
-                            <div><i class="fa-brands fa-youtube" class="social_icons" id="youtube"></i></div>
-                    </div>
-                </div>
-            </div>
-            
-
-            <div class="footer_content" id="registered_Office_Address">
-                <div><h3>Registered Office Address</h3></div>
-                <div><P>Fbpkart Internet Private Limited,
-                    BuNdings Alyssa, Begonia &
-                    Clove Embassy Tech Village,
-                    Outer Ring Road, Devarabeesanaha"i Wage,
-                    Bengakaru. 560103,
-                    Karnataka, India
-                    CIN : U51109KA2012PTC066107
-                    044-45614700 | 044-67415800
-                    Telephone:</P></div>
-            </div>
+      <div class="footer_above" id="footer_above_div">
+        <div class="footer_content" id="about">
+          <div><h3>About</h3></div>
+          <div>Contact Us</div>
+          <div>About Us</div>
+          <div>Careers</div>
+          <div>Flipkart Stories</div>
+          <div>Press</div>
+          <div>Corporate Information</div>
         </div>
-        <div class="footer_content_copyright" >
-            <div id="copyright"><p>All Rights Reserved | &copy; manoj kumar</p></div>
+        <div class="footer_content" id="group_companies">
+          <div><h3>GROUP COMPANIES</h3></div>
+          <div>Myntra</div>
+          <div>cleartrip</div>
+          <div>shopsy</div>
         </div>
+        <div class="footer_content" id="help">
+          <div><h3>HELP</h3></div>
+          <div>Payments</div>
+          <div>Shipping</div>
+          <div>Returns & Refunds</div>
+          <div>FAQ</div>
+        </div>
+        <div class="footer_content" id="consumer_policy">
+          <div><h3>CONSUMER POLICY</h3></div>
+          <div>Cancellation & Returns</div>
+          <div>Terms Of Service</div>
+          <div>Returns & Refunds</div>
+          <div>EPR</div>
+          <div>FSSAI Food Safety Connect</div>
+        </div>
+        <div class="footer_content" id="Mail_us">
+          <div class="mail_above">
+            <div><h3>MAIL US</h3></div>
+            <div>
+              <p>
+                Buildngs Alyssa, Begonia & Clove Embassy Tech Vi"age, Outer Ring
+                Road, Devarabeesanaha"i Vilager Bengaluru. 560103. Kunataka.
+                India
+              </p>
+            </div>
+          </div>
+          <div class="mail_below">
+            <div><h3>SOCIAL</h3></div>
+            <div class="social_icons_div">
+              <div>
+                <i
+                  class="fa-brands fa-facebook-f"
+                  class="social_icons"
+                  id="facebook"
+                ></i>
+              </div>
+              <div>
+                <i
+                  class="fa-brands fa-instagram"
+                  class="social_icons"
+                  id="instagram"
+                ></i>
+              </div>
+              <div>
+                <i
+                  class="fa-brands fa-x-twitter"
+                  class="social_icons"
+                  id="twitter"
+                ></i>
+              </div>
+              <div>
+                <i
+                  class="fa-brands fa-youtube"
+                  class="social_icons"
+                  id="youtube"
+                ></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer_content" id="registered_Office_Address">
+          <div><h3>Registered Office Address</h3></div>
+          <div>
+            <p>
+              Fbpkart Internet Private Limited, BuNdings Alyssa, Begonia & Clove
+              Embassy Tech Village, Outer Ring Road, Devarabeesanaha"i Wage,
+              Bengakaru. 560103, Karnataka, India CIN : U51109KA2012PTC066107
+              044-45614700 | 044-67415800 Telephone:
+            </p>
+          </div>
+        </div>
+      </div>
+      <div class="footer_content_copyright">
+        <div id="copyright">
+          <p>All Rights Reserved | &copy; manoj kumar</p>
+        </div>
+      </div>
     </footer>
-</body>
+  </body>
 </html>

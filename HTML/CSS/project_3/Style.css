@@ -1,0 +1,58 @@
+body, html {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.page_holder{
+    box-sizing: border-box;
+    position:relative;
+    
+}
+.container{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    position:relative;
+        border: 1px solid black;
+
+    height:200vh;
+
+}
+.chat-container{
+    /* border: 1px solid black; */
+    position:sticky;
+    bottom:0;
+    height: 50px;
+    width: 60px;
+    left:95%;
+    /* top: 90%; */
+    bottom: 10px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius: 50%;
+
+}
+.page1{
+    background-color:lightblue;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    border:1px solid black;
+    height:100vh;
+}
+.page2{
+    background-color:beige;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    border:1px solid black;
+    height:100vh;
+}
+#chatimg1{
+    height: 50px;
+    width: 50px;
+}
+

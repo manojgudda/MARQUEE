@@ -1,0 +1,176 @@
+body , html{
+    /* background-color: black; */
+    margin: 0;
+    padding: 0;
+    background-color: black;
+}
+
+.main{
+    /* border: 1px solid black; */
+    margin: 20px;
+    padding: 20px;
+}
+
+.content{
+    /* border: 1px solid black; */
+     margin: 20px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+
+}
+
+.card{
+    /* border: 1px solid black; */
+    background-color: white;
+    border-radius: 25px;
+    height: 60rem;
+    width: 40rem;
+    position: relative; 
+    /* display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;  */
+}
+.images{
+    height: 35%;
+    position: relative;
+}
+
+.bg_img{
+        background-image:url(https://images.unsplash.com/photo-1571757767119-68b8dbed8c97?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8YW5pbWUlMjBiYWNrZ3JvdW5kfGVufDB8fDB8fHww);
+        /* border: 1px solid black; */
+        border-radius: 25px;
+        height: 100%;
+        position: relative;
+}
+#add{
+    border: 3px solid rgba(0, 0, 0, 0.33);
+    padding: 15px;
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+    position: absolute;
+    top:1rem;
+    right: 1rem;
+    background-color: rgba(255, 255, 255, 0.584);
+}
+
+.porfile_div{
+    position: absolute;
+    top: 70%;
+    left: 35%;
+    /* width: 100%; */
+    /* height: 100%; */
+    border-radius: 50%;
+    /* border: 1px solid black; */
+}
+
+.profile_img_container{
+  width: 175px;                      /* Set any custom width */
+  height: 175px;                     /* Match the exact same height */
+  border-radius: 50%;                /* Makes the container a perfect circle */
+  overflow: hidden;                  /* Hides parts of the image that stick out */
+  border: 10px solid #fff;            /* Optional aesthetic border */
+  /* box-shadow: 0 4px 8px rgba(0,0,0,0.1); Optional shadow effect */
+
+}
+
+#profile_img{
+    width: 175px;
+    height: 175px;
+    object-fit: cover;                 /* Magic property: crops excess without distortion */
+    object-position:top;
+}
+
+.details_div{
+    /* border: 1px solid black; */
+    height: 35%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+    padding: 50px;
+}
+
+.name h1{
+    font-family: "Rubik", sans-serif;
+  font-optical-sizing: auto;
+
+}
+
+.name{
+    position: relative;
+    /* top: 20%; */
+}
+
+.para{
+    position: relative;
+    /* top: 30%; */
+}
+
+.social_div{
+    /* border: 1px solid black; */
+    height: 20%;
+    display:flex;
+    justify-content: center;
+    align-items: center;flex-direction: column;
+}
+
+.details{
+    border: 1px solid black;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 30px;
+    width: 80% ;
+    font-family: "Inter", sans-serif;
+    padding: 30px;
+    border-radius: 25px;
+    position: absolute;
+    bottom:13%;
+}
+
+.likes,
+.posts,
+.views{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap:20px
+}
+
+.no_oflikes,
+.no_ofposts,
+.no_ofviews{
+    font-weight: 800;
+    font-size: 30px;
+}
+
+.likes_icon,
+.posts_icon,
+.views_icon{
+    font-size: 20px;
+    font-weight: 400;
+}
+
+
+.soical_icons{
+    /* border: 1px solid black; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40%;
+    gap: 70px;
+    position: relative;
+    top: 15%;
+}
+
+#insta,
+#twitter,
+#threads{
+    width: 50px;
+    height: 50px;
+}

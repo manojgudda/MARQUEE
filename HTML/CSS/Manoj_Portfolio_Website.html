@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Manoj Kumar Gudda | Portfolio</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+      }
+      body {
+        background: #0a0a0a;
+        color: #fff;
+        overflow-x: hidden;
+      }
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        background:
+          linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+          linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+        background-size: 40px 40px;
+        z-index: -1;
+      }
+      nav {
+        display: flex;
+        justify-content: space-between;
+        padding: 25px 8%;
+        align-items: center;
+      }
+      nav ul {
+        display: flex;
+        gap: 30px;
+        list-style: none;
+      }
+      nav a {
+        color: white;
+        text-decoration: none;
+      }
+      .hero {
+        min-height: 90vh;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 8%;
+        gap: 50px;
+      }
+      .left {
+        max-width: 700px;
+      }
+      .tag {
+        display: inline-block;
+        padding: 8px 14px;
+        border: 1px solid #444;
+        border-radius: 30px;
+        margin-bottom: 20px;
+      }
+      h1 {
+        font-size: 4rem;
+        line-height: 1.1;
+        margin-bottom: 20px;
+      }
+      .highlight {
+        background: linear-gradient(90deg, #ffffff, #7f7f7f);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+      }
+      p {
+        font-size: 1.1rem;
+        color: #cfcfcf;
+        line-height: 1.7;
+      }
+      .btns {
+        margin-top: 30px;
+        display: flex;
+        gap: 15px;
+      }
+      .btn {
+        padding: 12px 22px;
+        border-radius: 12px;
+        text-decoration: none;
+        font-weight: bold;
+      }
+      .primary {
+        background: white;
+        color: black;
+      }
+      .secondary {
+        border: 1px solid #555;
+        color: white;
+      }
+      .card {
+        width: 340px;
+        padding: 25px;
+        background: rgba(255, 255, 255, 0.08);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        border-radius: 24px;
+        transform: rotate(-6deg);
+      }
+      .card h3 {
+        margin-bottom: 10px;
+      }
+      section {
+        padding: 80px 8%;
+      }
+      .skills {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 15px;
+        margin-top: 20px;
+      }
+      .skill {
+        background: #141414;
+        padding: 15px;
+        border-radius: 12px;
+        border: 1px solid #222;
+      }
+      .footer {
+        text-align: center;
+        padding: 40px;
+        color: #aaa;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <h2>Manoj Kumar Gudda</h2>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#project">Project</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero">
+      <div class="left">
+        <div class="tag">B.Tech CSE (AI & Data Science)</div>
+        <h1>
+          Hi, I'm <span class="highlight">Manoj Kumar Gudda</span><br />Python &
+          Full Stack Developer
+        </h1>
+        <p>
+          Adaptable and growth-oriented Computer Science undergraduate with a
+          strong foundation in Python, Web Development, Database Management, and
+          Data Structures & Algorithms. Currently building Finance OS while
+          continuously improving problem-solving and software development
+          skills.
+        </p>
+
+        <div class="btns">
+          <a class="btn primary" href="https://github.com/manojgudda">GitHub</a>
+          <a class="btn secondary" href="mailto:manojkumargudda9939@gmail.com"
+            >Contact Me</a
+          >
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Profile Snapshot</h3>
+        <p><strong>Education:</strong> Parul University</p>
+        <p><strong>CGPA:</strong> 6.88</p>
+        <p><strong>Semester:</strong> 5th Semester</p>
+        <p><strong>Location:</strong> Vadodara, India</p>
+        <p><strong>Languages:</strong> English, Hindi, Telugu, Urdu</p>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <br />
+      <p>
+        Passionate about technology, continuous learning, and building practical
+        software solutions. Strong communication and collaboration skills
+        combined with technical expertise in Python, DBMS, OOP, and Web
+        Development. Seeking opportunities to contribute, learn, and grow in the
+        software industry.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="skills">
+        <div class="skill">Python</div>
+        <div class="skill">SQL</div>
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Data Structures & Algorithms</div>
+        <div class="skill">Object-Oriented Programming</div>
+        <div class="skill">Database Management Systems</div>
+        <div class="skill">Git & GitHub</div>
+      </div>
+    </section>
+
+    <section id="project">
+      <h2>Featured Project</h2>
+      <br />
+      <h3>Finance OS (Ongoing)</h3>
+      <br />
+      <p>
+        Developing a personal finance management platform using Python Full
+        Stack technologies. Focused on financial tracking, budgeting, analytics,
+        database integration, and scalable software design.
+      </p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <br />
+      <p>Email: manojkumargudda9939@gmail.com</p>
+      <p>Phone: +91 8697755529</p>
+      <p>GitHub: github.com/manojgudda</p>
+      <p>LeetCode: leetcode.com/u/manojgudda</p>
+      <p>HackerRank: hackerrank.com/profile/manojkumargudda1</p>
+    </section>
+
+    <div class="footer">© 2026 Manoj Kumar Gudda • Portfolio Website</div>
+  </body>
+</html>

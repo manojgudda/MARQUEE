@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spider Portfolio</title>
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #121212; /* Dark theme */
+    color: #e0e0e0;
+    font-family: 'Courier New', Courier, monospace;
+    overflow: hidden; 
+    height: 100vh;
+    position: relative;
+  }
+
+  /* Spider Webs */
+  .web {
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    opacity: 0.6;
+    pointer-events: none;
+  }
+  .web-top-right {
+    top: -30px;
+    right: -30px;
+    transform: rotate(0deg);
+  }
+  .web-bottom-left {
+    bottom: -30px;
+    left: -30px;
+    transform: rotate(180deg);
+  }
+
+  /* Spider and Thread */
+  .spider-wrapper {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: grab;
+    z-index: 10;
+  }
+  .spider-wrapper:active {
+    cursor: grabbing;
+  }
+  
+  .thread {
+    width: 2px;
+    height: 120px;
+    background-color: #fff;
+    transition: height 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+  }
+
+  .spider {
+    width: 70px;
+    height: 70px;
+    fill: #e0e0e0;
+    /* Slight swing animation */
+    animation: swing 4s infinite ease-in-out alternate;
+    transform-origin: top center;
+  }
+
+  @keyframes swing {
+    0% { transform: rotate(-3deg); }
+    100% { transform: rotate(3deg); }
+  }
+
+  /* Interaction text */
+  .pull-text {
+    position: absolute;
+    top: 150px;
+    font-size: 0.9rem;
+    color: #888;
+    pointer-events: none;
+    transition: opacity 0.3s;
+  }
+
+  /* Hidden details that appear on interaction */
+  .details-card {
+    opacity: 0;
+    visibility: hidden;
+    margin-top: 30px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px 40px;
+    border-radius: 10px;
+    border: 1px solid #333;
+    transition: all 0.6s ease;
+    transform: translateY(-20px);
+  }
+
+  /* The Hover "Pull" Effect */
+  .spider-wrapper:hover .thread {
+    height: 350px;
+  }
+  .spider-wrapper:hover .pull-text {
+    opacity: 0;
+  }
+  .spider-wrapper:hover .details-card {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+</style>
+</head>
+<body>
+
+  <!-- Top Right Web -->
+  <svg class="web web-top-right" viewBox="0 0 100 100" stroke="#fff" stroke-width="1.5" stroke-linecap="round" fill="none">
+    <path d="M0,0 L100,100 M0,0 L100,50 M0,0 L50,100 M0,0 L100,20 M0,0 L20,100" stroke-width="2" opacity="0.8"/>
+    <path d="M20,20 Q35,40 50,25 Q65,15 80,20" />
+    <path d="M40,40 Q55,60 70,45 Q85,35 100,40" />
+    <path d="M60,60 Q75,80 90,65" />
+    <path d="M20,80 Q40,65 25,50 Q15,35 20,20" />
+    <path d="M40,100 Q60,85 45,70 Q35,55 40,40" />
+  </svg>
+
+  <!-- Bottom Left Web -->
+  <svg class="web web-bottom-left" viewBox="0 0 100 100" stroke="#fff" stroke-width="1.5" stroke-linecap="round" fill="none">
+    <path d="M0,0 L100,100 M0,0 L100,50 M0,0 L50,100 M0,0 L100,20 M0,0 L20,100" stroke-width="2" opacity="0.8"/>
+    <path d="M20,20 Q35,40 50,25 Q65,15 80,20" />
+    <path d="M40,40 Q55,60 70,45 Q85,35 100,40" />
+    <path d="M60,60 Q75,80 90,65" />
+    <path d="M20,80 Q40,65 25,50 Q15,35 20,20" />
+    <path d="M40,100 Q60,85 45,70 Q35,55 40,40" />
+  </svg>
+
+  <!-- Spider and Interaction -->
+  <div class="spider-wrapper">
+    <div class="thread"></div>
+    <svg class="spider" viewBox="0 0 24 24">
+      <!-- Body -->
+      <circle cx="12" cy="15" r="5" />
+      <circle cx="12" cy="9" r="3" />
+      <!-- Eyes -->
+      <circle cx="11" cy="8" r="0.8" fill="#121212"/>
+      <circle cx="13" cy="8" r="0.8" fill="#121212"/>
+      <!-- Legs Left -->
+      <path d="M9,9 L4,6 M9,11 L3,10 M9,13 L3,14 M9,15 L5,19" stroke="#e0e0e0" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+      <!-- Legs Right -->
+      <path d="M15,9 L20,6 M15,11 L21,10 M15,13 L21,14 M15,15 L19,19" stroke="#e0e0e0" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+    </svg>
+    <div class="pull-text">↑ Pull this for details</div>
+    
+    <div class="details-card">
+      <h2>Hello, I'm Manoj Kumar</h2>
+      <p>Welcome to my Web.</p>
+    </div>
+  </div>
+
+</body>
+</html>
