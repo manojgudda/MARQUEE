@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Registration Form</title>
+    <style>
+        /* Base Reset */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            /* A subtle off-white background makes the white form stand out */
+            background-color: #f3f4f6; 
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: #333;
+        }
+
+        .continer {
+            width: 100vw;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        #formbox {
+            width: 100%;
+            max-width: 450px;
+            background-color: #ffffff;
+            min-height: 400px;
+            padding: 40px 30px;
+            
+            /* Professional styling: rounded corners and a soft shadow */
+            border-radius: 10px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+            border: 1px solid #eaeaea;
+            
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .heading {
+            width: 100%;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .heading h2 {
+            font-size: 1.75rem;
+            font-weight: 600;
+            color: #111827;
+            letter-spacing: -0.5px;
+        }
+
+        .inputs {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            gap: 20px; 
+        }
+
+        .password,
+        .email,
+        .name {
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Styling labels to look clean and structured */
+        label {
+            font-size: 0.875rem;
+            font-weight: 500;
+            margin-bottom: 8px;
+            color: #4b5563;
+        }
+
+        /* Modernizing the inputs */
+        input {
+            width: 100%;
+            padding: 12px 15px;
+            font-size: 1rem;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            background-color: #f9fafb;
+            transition: all 0.2s ease;
+        }
+
+        input::placeholder {
+            color: #9ca3af;
+        }
+
+        /* Adding a "focus" state when the user clicks the input */
+        input:focus {
+            outline: none;
+            border-color: #2563eb;
+            background-color: #ffffff;
+            box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+        }
+
+        .error {
+            color: #dc2626;
+            font-size: 0.8rem;
+            font-weight: 500;
+            display: none; 
+            margin-top: 6px;
+        }
+
+        .btn {
+            width: 100%;
+            margin-top: 30px;
+        }
+
+        /* Making the button look clickable and premium */
+        button {
+            width: 100%;
+            padding: 14px;
+            background-color: #111827;
+            color: #ffffff;
+            font-size: 1rem;
+            font-weight: 600;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.2s ease, transform 0.1s ease;
+        }
+
+        button:hover {
+            background-color: #374151;
+        }
+
+        button:active {
+            transform: scale(0.98);
+        }
+    </style>
+</head>
+<body>
+    <div class="continer">
+        <form id="formbox">
+            <div class="heading">
+                <h2>FORM VALIDATION</h2>
+            </div>
+            <div class="inputs">
+                <div class="name">
+                    <label for="name" id="name-label">Full Name</label>
+                    <input type="text" id="name" name="name" required placeholder="John Doe">
+                    <p class="error" id="name-error"></p>
+                </div>
+                <div class="email">
+                    <label for="email" id="email-label">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="john@example.com">
+                    <p class="error" id="email-error"></p>
+                </div>
+                <div class="password">
+                    <label for="password" id="password-label">Password</label>
+                    <input type="password" id="password" name="password" placeholder="••••••••">
+                    <p class="error" id="password-error"></p>
+                </div>
+            </div>
+            <div class="btn">
+                <button type="submit" id="submitbtn">Register</button>
+            </div>
+        </form>
+    </div>
+
+    <script>
+        let form = document.querySelector("#formbox");
+
+        form.addEventListener("submit", (e) => {
+            e.preventDefault();
+
+            // name
+            let name = document.querySelector("#name").value;
+            let nameError = document.querySelector("#name-error");
+            
+            // Reset error message first
+            nameError.style.display = "none";
+            nameError.innerHTML = "";
+
+            // logic
+            if (!/^[a-zA-Z\s]+$/.test(name)){ // Added \s to allow spaces in names
+                nameError.style.display = "block";
+                nameError.innerHTML = "Name must contain only letters";
+            } else if (name.length > 25) { // Increased reasonable length for a full name
+                nameError.style.display = "block";
+                nameError.innerHTML = "Name must be less than 25 characters long";
+            } else if (name.length < 4) {
+                nameError.style.display = "block";
+                nameError.innerHTML = "Name must be at least 4 characters long";
+            }
+
+            // email
+            let email = document.querySelector("#email").value;
+            let emailError = document.querySelector("#email-error");
+
+            // Reset error message first
+            emailError.style.display = "none";
+            emailError.innerHTML = "";
+
+            //logic
+            if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+                emailError.style.display = "block";
+                emailError.innerHTML = "Please enter a valid email address";
+            }else if(email.length > 40){
+                emailError.style.display = "block";
+                emailError.innerHTML = "Email must be less than 40 characters long";
+            }else if(email.length < 10){
+                emailError.style.display = "block";
+                emailError.innerHTML = "Email must be at least 10 characters long";
+            }else if(!email.endsWith("@gmail.com")){
+                emailError.style.display = "block";
+                emailError.innerHTML = "Not a valid email address, please use a @gmail.com address";
+            }
+
+            // password
+            let password = document.querySelector("#password").value;
+            let passwordError = document.querySelector("#password-error");
+
+            // Reset error message first
+            passwordError.style.display = "none";
+            passwordError.innerHTML = "";
+
+            // logic
+            if(password.length < 8){
+                passwordError.style.display = "block";
+                passwordError.innerHTML = "Password must be at least 8 characters long";
+            }else if(password.length > 20){
+                passwordError.style.display = "block";
+                passwordError.innerHTML = "Password must be less than 20 characters long";
+            }else if(!/[A-Z]/.test(password)){
+                passwordError.style.display = "block";
+                passwordError.innerHTML = "Password must contain at least one uppercase letter";
+            }else if(!/[a-z]/.test(password)){
+                passwordError.style.display = "block";
+                passwordError.innerHTML = "Password must contain at least one lowercase letter";
+            }else if(!/[0-9]/.test(password)){
+                passwordError.style.display = "block";
+                passwordError.innerHTML = "Password must contain at least one number";
+            }else if(!/[!@#$%^&*]/.test(password)){
+                passwordError.style.display = "block";
+                passwordError.innerHTML = "Password must contain at least one special character (!@#$%^&*)";
+            }
+        })
+    </script>
+</body>
+</html>

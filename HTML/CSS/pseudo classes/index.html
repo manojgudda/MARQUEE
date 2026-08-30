@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Horizontal Boxes</title>
+    <style>
+      .gird-container{
+        display: grid;
+        grid-template-columns: 100px 100px 100px;
+        gap: 10px;
+      }
+
+      /* Box styling */
+      .box {
+        background-color: black;
+        color: white;
+        width: 100px;
+        height: 100px;
+
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      #box1:hover {
+        background-color: red;
+        border-radius: 50%;
+      }
+      #box2:active{
+        visibility: hidden;
+      }
+      #box3:active{
+        background-color:blue ;
+        scale: 1.5;
+      }
+      .gird-container :nth-child(6):active{
+        background-color: antiquewhite;
+      }
+      button:focus{
+        background-color: aqua;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="gird-container">
+      <div class="box" id="box1"></div>
+      <div class="box" id="box2"></div>
+      <div class="box" id="box3"></div>
+      <div class="box" id="box4"></div>
+      <div class="box" id="box5"></div>
+      <div class="box" id="box6"></div>
+    </div>
+    <button>css maaki</button>
+  </body>
+</html>

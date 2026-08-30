@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>To-Do List Builder</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            padding:40px;
+        }
+
+        input,button{
+            padding:10px;
+            margin:5px;
+        }
+
+        ul{
+            margin-top:20px;
+            padding-left:20px;
+        }
+
+        li{
+            margin:10px 0;
+        }
+
+        .delete-btn{
+            margin-left:10px;
+            color:white;
+            background:red;
+            border:none;
+            padding:4px 8px;
+            cursor:pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>To-Do List Builder</h1>
+
+    <input type="text" id="todo-input" placeholder="Enter Task">
+    
+    <button id="add-btn">Add</button>
+    <button id="duplicate-btn">Duplicate Last</button>
+    <button id="priority-btn">Insert at Top</button>
+
+    <ul id="todo-list"></ul>
+
+    <script>
+
+        // step 1 : GRAB YOUR HTML ELEMENTS
+        // WE ARE CREATING VARIABLES (BOXES HOLDING INFORMATION) TO STORE OUR HTML ELEMENTS.
+        const input = document.getElementById("todo-input");
+        const list = document.getElementById("todo-list");
+        const addBtn = document.getElementById("add-btn");
+        const duplicateBtn = document.getElementById("duplicate-btn");
+        const priorityBtn = document.getElementById("priority-btn");
+
+        // STEP 2 : CREATE A HELPER FUNCTION FOR DELETING
+        // This is a reusable recipe. Whenever we create a new delete button,
+        function attachdelete(button){
+            button.addEventListener("click",function(){
+                button.parentElement.remove();
+            });
+        }
+    </script>
+
+</body>
+</html>

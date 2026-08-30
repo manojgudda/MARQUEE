@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{
+            height: 100px;
+            width: 100px;
+            background-color: green;
+            /* transition-property: background-color;
+            transition-duration: 2s;
+            transition-timing-function: ease-in-out;
+            transition-delay: 0s; */
+
+            /* short hand */
+            
+
+
+        }
+
+        #box1{
+            transition: background 1s ease-in-out 0s ,
+             border-radius 1s ease-in-out 0s,
+             width 1s ease-in-out 0s,
+             height 1s ease-in-out 0s
+             tranform 1s ease-in-out
+             ;
+             
+        }
+
+        #box1:hover{
+            background-color: brown;
+            border-radius: 50%;
+            width: 500px;
+            height: 500px;
+            transform: translatex(200PX) translateY(200PX) ;
+        }
+
+
+
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="box" id="box1">
+        <div class="box" id="box2">
+        
+        </div>
+    </div>
+    
+</body>
+</html>

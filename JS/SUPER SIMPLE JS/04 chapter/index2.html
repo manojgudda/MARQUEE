@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      #add {
+        background-color: yellow;
+      }
+      #buy {
+        background-color: red;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="heading">
+        <h1>ADULT PLAIN COTTON T-SHIRT</h1>
+      </div>
+      <div class="price">price : $7.99</div>
+      <div class="btns">
+        <button id="add" onclick="alert('added')">add to cart</button>
+        <!-- Removed the old inline onclick to let the script handle the click -->
+        <button id="buy">buy now</button>
+      </div>
+    </div>
+
+    <!-- JavaScript integration -->
+    <script>
+      const buyButton = document.getElementById("buy");
+
+      buyButton.addEventListener("click", () => {
+        console.log("Loading...");
+        alert("Purchased");
+      });
+    </script>
+  </body>
+</html>

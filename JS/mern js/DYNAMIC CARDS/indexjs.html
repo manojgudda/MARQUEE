@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Cards</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background-color: #f3f4f6; 
+            color: #1f2937;
+            padding: 40px 20px;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            max-width: 1600px; 
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            color: #111827;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+        }
+
+        .product-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+            width: 100%;
+        }
+
+        .product-card {
+            background-color: #ffffff;
+            width: 280px;
+            border-radius: 12px;
+            overflow: hidden; 
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+
+        /* CHANGED: Made the image a perfect square to prevent awkward cropping */
+        .product-image {
+            width: 100%;
+            aspect-ratio: 1 / 1; 
+            object-fit: cover; 
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .product-title {
+            font-size: 1.25rem;
+            font-weight: 700;
+            margin: 16px 16px 8px 16px;
+            color: #111827;
+        }
+
+        .product-info {
+            font-size: 0.9rem;
+            color: #6b7280;
+            margin: 0 16px 16px 16px;
+            line-height: 1.5;
+            flex-grow: 1; 
+        }
+
+        .product-price {
+            font-size: 1.15rem;
+            color: #2563eb; 
+            margin: 0 16px 20px 16px;
+            background-color: #eff6ff;
+            padding: 8px 12px;
+            border-radius: 6px;
+            display: inline-block;
+            align-self: flex-start;
+        }
+    </style>
+
+</head>
+<body>
+    <div class="container">
+        <h1 class="section-title">Our Products</h1>
+        <div class="product-grid" id="product-grid"></div>
+    </div>
+    
+    <script>
+        const products = [
+            {
+                name: "Laptop",
+                brand: "Dell",
+                price: "₹65,000",
+                category: "Electronics",
+                image: "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=600&auto=format&fit=crop&q=60"
+            },
+            {
+                name: "iPhone",
+                brand: "Apple",
+                price: "₹80,000",
+                category: "Mobile",
+                image: "https://images.unsplash.com/photo-1726587912121-ea21fcc57ff8?w=600&auto=format&fit=crop&q=60"
+            },
+            {
+                name: "Shoes",
+                brand: "Nike",
+                price: "₹4,000",
+                category: "Fashion",
+                image: "https://images.unsplash.com/photo-1651255122187-d49ae6f41736?w=600&auto=format&fit=crop&q=60"
+            },
+            {
+                name: "Headphones",
+                brand: "Sony",
+                price: "₹5,500",
+                category: "Electronics",
+                image: "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?w=600&auto=format&fit=crop&q=60"
+            },
+            {
+                name: "Watch",
+                brand: "Titan",
+                price: "₹3,500",
+                category: "Accessories",
+                image: "https://images.unsplash.com/photo-1620625515032-6ed0c1790c75?w=600&auto=format&fit=crop&q=60"
+            }
+        ];
+        
+        const productGrid = document.getElementById('product-grid');
+
+        products.forEach(product => {
+            const card = document.createElement('div');
+            card.className = "product-card";
+
+            card.innerHTML = `
+                <img src="${product.image}" alt="${product.name}" class="product-image">
+                <h3 class="product-title">${product.name}</h3>
+                <div class="product-info"> 
+                    <strong>Brand:</strong> ${product.brand}
+                    <br>
+                    <strong>Category:</strong> ${product.category}
+                </div>
+                <div class="product-price"> 
+                    <strong>${product.price}</strong> 
+                </div>
+            `;
+
+            productGrid.appendChild(card);
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> responsive card layout </title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            padding: 20px;
+        }
+        .main{
+            display: flex;
+            flex-direction: column;
+        }
+        .heading{
+            display: flex;
+            justify-content:center;
+            align-items: center;
+            margin: 20px;
+        }
+        .grid-container{
+            display: grid;
+            grid-template-rows: 70vh ;
+            grid-template-columns: repeat(5,1fr);
+            border: 3px solid black;
+            background: linear-gradient(1B35deg,#048442, #0b1475);
+            border-radius: 15px;
+            padding: 20px;
+            gap: 15px;
+        }
+        .grid-items{
+            /* border: 1px solid red; */
+            /* object-fit: contain; */
+        }
+        #img{
+            width: 100%;
+            height: 100%;
+            object-fit: cover; 
+            display: block;
+            border-radius: 15px;
+        }
+        
+
+
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="heading"><h1>Responsive Card Layout</h1></div>
+        <div class="grid-container">
+            <div class="grid-items" id="box1">
+                <img src="https://images.unsplash.com/photo-1558572687-df2e1e142ea3?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTR8fDklM0ExNnxlbnwwfHwwfHx8MA%3D%3D" alt="" id="img">
+            </div>
+            <div class="grid-items" id="box2">
+                <img src="https://plus.unsplash.com/premium_photo-1734460426124-331f69ae6530?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTN8fDklM0ExNnxlbnwwfHwwfHx8MA%3D%3D" alt="" id="img">
+            </div>
+            <div class="grid-items" id="box3">
+                <img src="https://images.unsplash.com/photo-1604903256031-4328f723fa33?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fDklM0ExNnxlbnwwfHwwfHx8MA%3D%3D" alt="" id="img">
+            </div>
+            <div class="grid-items" id="box4">
+                <img src="https://images.unsplash.com/photo-1563292576-61ad0f9065a4?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzJ8fDklM0ExNnxlbnwwfHwwfHx8MA%3D%3D" alt="" id="img">
+            </div>
+            <div class="grid-items" id="box5">
+                <img src="https://images.unsplash.com/photo-1524563533368-5dc20937d23e?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjN8fDklM0ExNiUyMG1vdW50JTIwZnVqaXxlbnwwfHwwfHx8MA%3D%3D" alt="" id="img">
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>

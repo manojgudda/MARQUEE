@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* ADDED: This creates the 3D space for the translateZ animation */
+        .main {
+            perspective: 1000px; 
+        }
+
+        .box{
+            background-color: black;
+            width: 100px;
+            height: 100px;
+            /* border-radius: 50%; */
+        }
+        
+        .box:hover{
+            animation-play-state: paused;
+        }
+
+        #box1{
+            animation-name: slidein;
+            animation-duration: 2s;
+            animation-timing-function: ease-in-out;
+            animation-delay: 1ms;
+            animation-iteration-count: infinite; 
+            animation-direction:alternate-reverse;
+        }
+        
+        @keyframes slidein{
+            0%{
+                transform: translateX(0px);
+            }
+            50%{      
+                transform: translateX(500px);
+            }
+            100%{
+                transform: translateX(300px);
+            }
+        }
+
+        #box2{
+            animation-name: bounce;
+            animation-duration: 2s;
+            animation-timing-function: ease-in-out;
+            animation-delay: 1ms;
+            animation-iteration-count: infinite; 
+            animation-direction:alternate-reverse;
+        }
+        
+        @keyframes bounce{
+            0%{
+                transform: translateY(0px)
+            }
+            50%{
+                transform: translateY(500px);
+            }
+            100%{
+                transform: translateY(300px);
+            }
+        }
+
+        #box3{
+            position: relative;
+            left: 100px;
+            animation-name: slip;
+            animation-duration: 2s;
+            animation-timing-function: ease-in-out;
+            animation-delay: 1ms;
+            animation-iteration-count: infinite; 
+            animation-direction:alternate-reverse;
+        }
+
+        @keyframes slip{
+            0%{
+                transform: translateZ(0px); /* Pushes the box away */
+            }
+            50%{
+                transform: translateZ(200px); /* Pulls the box closer */
+            }
+            100%{
+                transform: translateZ(-300px); /* Pushes it back */
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="box" id="box1" ></div>
+        <br>
+        <div class="box" id="box2"></div>
+        <br>
+        <div class="box" id="box3"></div>
+    </div>
+</body>
+</html>

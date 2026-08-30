@@ -17,14 +17,14 @@ console.log(a);
 
 
 
-1.1234567890
-a
-"jfasfasfhsodjhf"
-   // NULL 
-int = integers -> 12345678910
-float = decimals -> 1.1 
-double = 1.22234
-strings =""
+// 1.1234567890
+// a
+// "jfasfasfhsodjhf"
+//    // NULL 
+// int = integers -> 12345678910
+// float = decimals -> 1.1 
+// double = 1.22234
+// strings =""
 
 
 

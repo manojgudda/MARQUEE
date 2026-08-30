@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>To-Do List Builder</title>
+
+    <style>
+        /* This section is just CSS making things look neat and spaced out. */
+        body { font-family: Arial, sans-serif; padding: 40px; }
+        input, button { padding: 10px; margin: 5px; }
+        ul { margin-top: 20px; padding-left: 20px; }
+        li { margin: 10px 0; }
+        .delete-btn {
+            margin-left: 10px; color: white; background: red;
+            border: none; padding: 4px 8px; cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>To-Do List Builder</h1>
+
+    <!-- These are the HTML elements we will control with JavaScript -->
+    <input type="text" id="todo-input" placeholder="Enter Task">
+    <button id="add-btn">Add</button>
+    <button id="duplicate-btn">Duplicate Last</button>
+    <button id="priority-btn">Insert at Top</button>
+
+    <!-- This is the empty list where our tasks will eventually go -->
+    <ul id="todo-list"></ul>
+
+    <script>
+        // ==========================================
+        // STEP 1: GRAB THE HTML ELEMENTS
+        // ==========================================
+        // We are creating variables (boxes holding information) to store our HTML elements.
+        const input = document.getElementById("todo-input");
+        const list = document.getElementById("todo-list");
+        const addBtn = document.getElementById("add-btn");
+        const duplicateBtn = document.getElementById("duplicate-btn");
+        const priorityBtn = document.getElementById("priority-btn");
+
+        // ==========================================
+        // STEP 2: CREATE A HELPER FUNCTION FOR DELETING
+        // ==========================================
+        // This is a reusable recipe. Whenever we create a new delete button, 
+        // we pass it into this function so it knows how to delete its parent task.
+        function attachDelete(button) {
+            // Tell the button to listen for a "click"
+            button.addEventListener("click", function() {
+                // When clicked, find the button's parent (the <li> task) and remove it completely!
+                button.parentElement.remove();
+            });
+        }
+
+        // ==========================================
+        // STEP 3: THE "ADD NEW TASK" BUTTON
+        // ==========================================
+        addBtn.addEventListener("click", function() {
+            // First, check if the input box is empty. 
+            // .trim() removes invisible spaces. If it's empty, show an error and stop (return).
+            if(input.value.trim() === "") {
+                alert("Enter a task");
+                return;
+            }
+
+            // Create a brand new <li> (list item) element in JavaScript's memory.
+            const li = document.createElement("li");
+            // Set the text of that new list item to whatever the user typed in the input box.
+            li.innerText = input.value;
+
+            // Create a brand new <button> element to act as our delete button.
+            const deleteBtn = document.createElement("button");
+            deleteBtn.innerText = "X";
+            deleteBtn.className = "delete-btn"; // Give it the red CSS styling
+
+            // Use our helper function from Step 2 to make this button actually delete things.
+            attachDelete(deleteBtn);
+
+            // Put the delete button INSIDE the list item.
+            li.appendChild(deleteBtn);
+            // Put the completely finished list item INSIDE the main HTML list (<ul>).
+            list.appendChild(li);
+            
+            // Clear the input box so it's empty for the next task.
+            input.value = "";
+        });
+
+        // ==========================================
+        // STEP 4: THE "DUPLICATE LAST" BUTTON
+        // ==========================================
+        duplicateBtn.addEventListener("click", function() {
+            // Check if there is actually a task in the list to duplicate.
+            // list.lastElementChild looks at the very bottom item.
+            if(list.lastElementChild) {
+                // cloneNode(true) makes an exact, deep copy of that bottom HTML item.
+                const clone = list.lastElementChild.cloneNode(true);
+                
+                // Even though we copied the item, the "click to delete" magic didn't copy over.
+                // We have to find the button inside our new clone...
+                const deleteBtn = clone.querySelector("button");
+                // ...and attach the delete magic to it.
+                attachDelete(deleteBtn);
+                
+                // Finally, stick our finished clone at the bottom of the list.
+                list.appendChild(clone);
+            }
+        });
+
+        // ==========================================
+        // STEP 5: THE "INSERT AT TOP" BUTTON
+        // ==========================================
+        priorityBtn.addEventListener("click", function() {
+            // Just like adding a normal task, we create a new <li> element.
+            const li = document.createElement("li");
+            // Instead of taking user input, we force the text to be "Priority Task".
+            li.innerText = "Priority Task";
+
+            // Create and style the delete button for it.
+            const deleteBtn = document.createElement("button");
+            deleteBtn.innerText = "X";
+            deleteBtn.className = "delete-btn";
+
+            // Attach the delete magic to the button.
+            attachDelete(deleteBtn);
+            // Put the button inside the list item.
+            li.appendChild(deleteBtn);
+            
+            // Here is the trick: Instead of appendChild (which puts it at the bottom),
+            // we use insertBefore. We tell it to insert our new 'li', right before the 
+            // 'firstChild' (the very top item) of the list.
+            list.insertBefore(li, list.firstChild);
+        });
+
+    </script>
+</body>
+</html>

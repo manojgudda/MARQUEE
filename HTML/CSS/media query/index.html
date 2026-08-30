@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: black;
+            box-sizing: border-box;
+            margin: 0;
+        }
+        .main{
+            height: 100vh;
+
+        background-color: rgba(240, 248, 255, 0.411);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+
+        }
+        .box{
+            height: 300px;
+            width: 300px;
+            background-color: blue;
+        }
+
+        @media (max-width:900px) {
+            .main{
+                background-color: aquamarine;
+                flex-direction: column;
+            }
+            .box{
+                background-color: bisque;
+                border-radius: 50%;
+            }
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+        <div class="box"></div>
+    </div>
+</body>
+</html>

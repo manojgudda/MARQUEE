@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      :root {
+        --c1: #fcba03;
+        --c2: #0373fc;
+        --c3: #fc0303;
+        --c4: #299c1c;
+        --hw:150px;
+        --zi1:4;
+        --zi2:3;
+        --zi3:2;
+        --zi4:1;
+        --s1:0px;
+        --s2:50px;
+        --s3:100px;
+        --s4:150px;
+      }
+      .parent{
+        position: relative;
+      }
+      .box {
+        height: var(--hw);
+        width: var(--hw);
+        border: 2px solid black;
+        position: absolute;
+      }
+      .parent :nth-child(1) {
+        background-color: var(--c1);
+        top: var(--s1);
+        left: var(--s1);
+        z-index: var(--zi1);
+        
+      }
+      .parent :nth-child(2) {
+        background-color: var(--c2);
+        top: var(--s2);
+        left: var(--s2);
+        z-index: var(--zi2);
+      }
+      .parent :nth-child(3) {
+        background-color: var(--c3);
+        top: var(--s3);
+        left: var(--s3);
+        z-index: var(--zi3);
+      }
+      .parent :nth-child(4) {
+        background-color: var(--c4);
+        top: var(--s4);
+        left: var(--s4);
+        z-index: var(--zi4);
+      }
+
+      .box:hover{
+        border-radius: 50%;
+        scale: 2;
+        /* z-index: 0; */
+      }
+
+    
+    </style>
+  </head>
+  <body>
+    <div class="parent">
+      <div class="box" id="box1"></div>
+      <div class="box" id="box2"></div>
+      <div class="box" id="box3"></div>
+      <div class="box" id="box4"></div>
+    </div>
+  </body>
+</html>

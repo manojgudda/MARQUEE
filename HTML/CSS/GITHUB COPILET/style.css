@@ -1,0 +1,194 @@
+:root{
+    --hwrowcol:1fr;
+    --hwrowcol2:0.15fr;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.main{
+    background-color: black;
+    color: white;
+}
+
+.grid-container{
+    display: grid;
+    grid-template-columns: var(--hwrowcol) var(--hwrowcol);
+    grid-template-rows: var(--hwrowcol) var(--hwrowcol);
+    height: 100vh;
+    width: 100vw;
+}
+
+.grid_item{
+}
+
+#top-box{
+    grid-column: 1/2 span;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#git_img{
+    height: 400px;
+    width: 600px;
+}
+
+.r1c1_content1{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.r1c1content_right h6{
+    font-family: "Geist Mono", monospace;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    color: rgba(240, 248, 255, 0.758);
+}
+
+.r1c1content_left{
+    background-color: rgb(0, 255, 81);
+    height: 10px;
+    width: 7px;
+}
+
+.r1c1_content2 h1{
+    font-family: "Arimo", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.r1c1_content3{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.r1c1_content2{
+    margin: 20px;
+}
+
+.r1c1_content3{
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+    "wdth" 100;
+    color: rgba(240, 248, 255, 0.758);
+}
+
+#bottom-left{
+    display: grid;
+    grid-template-rows: var(--hwrowcol2) var(--hwrowcol2) var(--hwrowcol2);
+    gap: 10px;
+    margin-left: 200px;
+    margin-top: 70px;
+}
+
+.bottom-left-r1 h1{
+    font-family: "Noto Sans JP", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-size:1.9rem;
+}
+
+.bottom-left-r1 :nth-child(2){
+}
+
+.bottom-left-r2 p{
+    font-size: 1rem;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+    "wdth" 100;
+    color: rgba(240, 248, 255, 0.758);
+    width: 55%;
+}
+
+/* --- EXPLORE LINK & ANIMATIONS --- */
+
+.explore-link {
+    position: relative;
+    text-decoration: none;
+    color: #58a6ff; /* Exact light blue color */
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    font-size: 1rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding-bottom: 4px;
+}
+
+/* Sliding Underline */
+.explore-link::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: #58a6ff;
+    transition: width 0.3s ease-in-out;
+}
+
+.explore-link:hover::before {
+    width: 100%;
+}
+
+/* Custom Animated Arrow Container */
+.custom-arrow {
+    position: relative;
+    display: inline-block;
+    width: 16px;
+    height: 12px;
+    margin-left: 2px;
+}
+
+/* The Chevron Head (>) */
+.custom-arrow::after { 
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 0; /* Starts flush left */
+    width: 6px;
+    height: 6px;
+    border-top: 2px solid #58a6ff;
+    border-right: 2px solid #58a6ff;
+    transform: rotate(45deg);
+    transition: left 0.3s ease-in-out;
+}
+
+/* The Arrow Tail (Line) */
+.custom-arrow::before { 
+    content: "";
+    position: absolute;
+    top: 6px; 
+    left: 0;
+    width: 0px; /* Starts hidden */
+    height: 2px;
+    background-color: #58a6ff;
+    transition: width 0.3s ease-in-out;
+}
+
+/* Hover: Move Chevron Right */
+.explore-link:hover .custom-arrow::after {
+    left: 6px; 
+}
+
+/* Hover: Expand Tail */
+.explore-link:hover .custom-arrow::before {
+    width: 13px; 
+}
