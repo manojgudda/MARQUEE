@@ -1,232 +1,93 @@
-* {
-    padding: 0;
-    margin: 0;
-    box-sizing: border-box;
-}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Studio Namma desi version</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <nav class="nav-main">
+        <div class="nav-left">
+          <p id="studio_nama_item">STUDIO NAMMA</p>
+          <p id="DARK">DARK MODE</p>
+        </div>
+        <div class="nav-right">
+          <p id="menu_item">MENU</p>
+          <p id="lets_talk">LET'S TALK!</p>
+        </div>
+      </nav>
+      
+      <nav class="time-nav">
+         <div class="time-containeer"> hong komng china 10 : 12 : 12  </div>
+      </nav>
+      
+      <div class="menu-overlay-container">
+        <div class="menu-bar-left">
+          <div class="menubar-content">
+            <div class="menubar-content-img">
+              <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2VpMG44djBzcW5zMzVkdTJkaW42ZnB2dDd4OGNsMWc3bGg1MGEyZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/LkfPHO98dEkmOvebI5/giphy.gif" alt="">
+            </div>
+            <div class="menubar-items">HOME</div>
+          </div>
+          <div class="menubar-content">
+            <div class="menubar-content-img">
+              <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExeHZoMXZ1eWx6ZGt6YWNrM2MybWU0MDEyMWE4bXkzNnhyZzJwODhydiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/toXKzaJP3WIgM/giphy.gif" alt="">
+            </div>
+            <div class="menubar-items">WORK</div>
+          </div>
+          <div class="menubar-content">
+            <div class="menubar-content-img">
+              <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExNzVmNzY5a2R0N2tqd3p5azVhMXg5a3pveWx0aGdhMXJsdXRoZDg0biZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ga6Hw8za1s5mjVAv9k/giphy.gif" alt="">
+            </div>
+            <div class="menubar-items">SERVICES</div>
+          </div>
+          <div class="menubar-content">
+            <div class="menubar-content-img">
+              <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExb2hxdTE4Z3JkeTdhNWNmbXI1bGo1YjdxNWF6N2p2cDE4NXp0dDR2NSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/GHpM4erxFce7359ddC/giphy.gif" alt="">
+            </div>
+            <div class="menubar-items">APPROACH</div>
+          </div>
+        </div>
+        
+        <div class="menu-bar-right">
+          <div class="menubar-content">
+            <div class="menubar-content-img">
+              <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExaHoxa2t4NXB0ZHhzbHg5N3o0ZTJta2dpM3Y5cXpibngwc2Y2aDFsciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Um79V2KjSctXy/200.webp" alt="">
+            </div>
+            <div class="menubar-items">STUDIO</div>
+          </div>
+          <div class="menubar-content">
+            <div class="menubar-content-img">
+              <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExaDI3eGFtM21yenM3aDV3MG02aGtpMmc0end4aHJuMG9idG80NTFocCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/igynXOiKs0J2ttjt6l/200.webp" alt="">
+            </div>
+            <div class="menubar-items">PLAN</div>
+          </div>
+          <div class="menubar-content">
+            <div class="menubar-content-img">
+              <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExajhqcnkwMnl0amFqemdqejU5YTJyMzB6YnZlbzdpMGd1cHNkb3Q4dCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/11tqljvNZyY3PW/200.webp" alt="">
+            </div>
+            <div class="menubar-items">NEWS</div>
+          </div>
+        </div>
+      </div>
 
-body {
-    background-color: #E4E4E4;
-    color: #000000;
-    transition: background-color 0.5s ease-in-out, color 0.5s ease-in-out;
-}
-
-@font-face {
-    font-family: 'gt-pressura-mono';
-    src: url('https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985/679cbd779f2ae36caa619a62_GT%20Pressura%20Mono%20Light%20Web.ttf') format('truetype');
-    font-weight: normal; 
-    font-style: normal;
-}
-
-@font-face {
-    font-family: 'Mixtape-Extra-Condensed';
-    src: url('https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985/68396a14a9b4604f87fdbba4_MixtapeExtraCondensed-ExtraBold.otf') format('truetype');
-    font-weight: normal; 
-    font-style: normal;
-}
-
-.container {
-    min-height: 100vh;
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-}
-
-.nav-main {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    width: 100%;
-    position: fixed;
-    top: 0;
-    left: 0;
-    z-index: 100;
-    padding: 1.5rem; 
-}
-
-.nav-main p {
-    font-size: 0.9rem; 
-    font-family: 'gt-pressura-mono', monospace;
-    font-weight: normal;
-    letter-spacing: 2px;
-    text-transform: uppercase;
-    width: 140px; 
-    cursor: pointer; 
-    color: #000000;
-    transition: color 1s ease-in-out;
-}
-
-.nav-left {
-    display: flex;
-    align-items: center;
-    gap: 10vw;
-}
-
-.nav-right {
-    display: flex;
-    align-items: center;
-    gap: 15vw;
-}
-
-.time-nav {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    width: 100%;
-    position: fixed;
-    top: 95%;
-    left: 80%;
-    z-index: 100;
-    padding: 1.5rem; 
-}
-
-.hero-section {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-    width: 100%;
-}
-
-.hero-section p {
-    font-size: 208px;
-    font-family: "Mixtape-Extra-Condensed", Verdana, sans-serif;
-    width: 60%;
-    text-align: center;
-    letter-spacing: -10px;
-    line-height: 168px;
-    color: #000000;
-    transition: color 1s ease-in-out;
-}
-
-.cursor_follow_video_container {
-    transition: all linear 0.05s;
-    position: fixed;
-    pointer-events: none;
-    z-index: 999;
-    transform: translate(5%, 5%);
-}
-
-#cursor_video {
-    height: 400px;
-    width: 300px;
-    border-radius: 15px;
-    display: none; 
-    object-fit: cover;
-}
-
-.hero-section2 {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    height: 100vh;
-    width: 100%;
-    background-color: black;
-}
-
-/* --- Dark Mode State --- */
-body.dark-mode {
-    background-color: #000000;
-    color: #E4E4E4;
-}
-
-body.dark-mode .nav-main p,
-body.dark-mode .hero-section p {
-    color: #E4E4E4;
-} 
-
-/* --- MENU-OVERLAY --- */
-.menu-overlay-container {
-    background-color: #800000;
-    height: 100vh;
-    width: 100%;
-    display: flex;
-    position: fixed;
-    top: 0;
-    left: 0;
-    z-index: 90; 
-    align-items: center;
-    justify-content: space-between; 
-    padding: 2rem 10vw; 
-    transform: translate(0, -110%);
-    transition: transform 0.6s cubic-bezier(0.77, 0, 0.175, 1);
-    overflow-y: auto;
-}
-
-.menu-bar-right, .menu-bar-left {
-    display: flex;
-    flex-direction: column;
-}
-
-.menu-bar-right {
-    position: relative;
-    left: -15vw;
-    top: 10vh;
-}
-
-.menu-bar-left {
-    position: relative;
-    left: -5vw;
-}
-
-/* --- MENU ANIMATIONS --- */
-.menubar-content {
-    position: relative;
-    display: flex;
-    align-items: center;
-    height: 10rem; 
-    cursor: pointer;
-    transition: opacity 0.4s ease; 
-}
-
-.menubar-items {
-    font-family: 'Mixtape-Extra-Condensed', sans-serif; 
-    font-size: 8rem;
-    opacity: 0;
-    transform: translateY(60px) translateX(0px); 
-    transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.5s ease;
-}
-
-/* The Container handles the width animation and crops the image */
-.menubar-content-img {
-    position: absolute; 
-    left: 0;
-    opacity: 0;
-    width: 0px; /* Starts at 0 width */
-    overflow: hidden; /* This creates the "reveal/wipe" effect */
-    pointer-events: none;
-    /* Transition width instead of transform */
-    transition: width 0.7s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.5s ease;
-}
-
-/* The Image itself stays fixed so it doesn't squish while the container grows */
-.menubar-content img {
-    border-radius: 15px;
-    height: 8rem;
-    width: 14.2rem;
-    max-width: none; /* Forces image to stay full width even in a tiny container */
-    object-fit: cover;
-    display: block;
-}
-
-/* 1. SLIDE-IN EFFECT WHEN MENU OPENS */
-.menu-overlay-container.active .menubar-items {
-    opacity: 1;
-    transform: translateY(0px) translateX(0px); 
-}
-
-.menu-overlay-container .menubar-content:hover {
-    opacity: 1;
-}
-
-.menubar-content:hover .menubar-items {
-    transform: translateX(14.5rem) translateY(0px);
-    transition-delay: 0s ; 
-}
-
-/* On hover, expand the container's width to reveal the image */
-.menubar-content:hover .menubar-content-img {
-    opacity: 1;
-    width: 14.2rem; /* Expands to match the image's actual width */
-}
+      <div class="hero-section">
+        <p>WE THINK CRAFT AND DESIGN</p>
+        <div class="cursor_follow_video_container">
+          <video
+            id="cursor_video"
+            src="https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985%2F68dfa4ffe42ad829f9d5bd31_Home-Hero-lightV5-transcode.mp4"
+            autoplay
+            muted
+            loop
+          ></video>
+        </div>
+      </div>
+      <div class="hero-section2"></div>
+    </div>
+    
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -87,13 +87,12 @@ dark_item.addEventListener("click", () => {
     }
 });
 
-// --- MENU TOGGLE (Updated with .active class) ---
+// --- MENU TOGGLE ---
 menu_item.addEventListener("click", () => {
     isMenuOpen = !isMenuOpen;
 
     if (isMenuOpen) {
         menuOverlay.style.transform = "translate(0, 0)";
-        menuOverlay.classList.add("active"); // Triggers CSS slide-in
         menu_item.textContent = "CLOSE";
         
         // Hide and pause the cursor video
@@ -101,11 +100,39 @@ menu_item.addEventListener("click", () => {
         cursor_video.style.display = "none";
     } else {
         menuOverlay.style.transform = "translate(0, -110%)";
-        menuOverlay.classList.remove("active"); // Resets CSS slide-in
         menu_item.textContent = "MENU";
         
         // Resume playing when menu closes
         cursor_video.style.display = "block";
         cursor_video.play();
     }
+});
+
+// --- MENUBAR ITEMS HOVER ANIMATION ---
+let menubar_contents = document.querySelectorAll(".menubar-content");
+
+menubar_contents.forEach(content => {
+    let imgContainer = content.querySelector(".menubar-content-img");
+    
+    // Fix: Changed querySelectorAll to querySelector because we want a single element's style
+    let menubar_item = content.querySelector(".menubar-items"); 
+
+    content.addEventListener("mouseenter", () => {
+        // Only fade the image in
+        imgContainer.style.opacity = "1";
+        imgContainer.style.transform = "translateX(0px)";
+        
+        // Fix: Changed 'traslateX' to 'translateX'
+        menubar_item.style.transform = "translateX(14.5rem)"; 
+        
+    });
+
+    content.addEventListener("mouseleave", () => {
+        // Only fade the image out
+        imgContainer.style.opacity = "0";
+        imgContainer.style.transform = "translateX(-20px)";
+        
+        // Fix: Changed 'traslateX' to 'translateX'
+        menubar_item.style.transform = "translateX(0px)"; 
+    });
 });
