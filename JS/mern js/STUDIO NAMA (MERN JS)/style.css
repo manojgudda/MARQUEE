@@ -1,93 +1,168 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Studio Namma desi version</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <div class="container">
-      <nav class="nav-main">
-        <div class="nav-left">
-          <p id="studio_nama_item">STUDIO NAMMA</p>
-          <p id="DARK">DARK MODE</p>
-        </div>
-        <div class="nav-right">
-          <p id="menu_item">MENU</p>
-          <p id="lets_talk">LET'S TALK!</p>
-        </div>
-      </nav>
-      
-      <nav class="time-nav">
-         <div class="time-containeer"> hong komng china 10 : 12 : 12  </div>
-      </nav>
-      
-      <div class="menu-overlay-container">
-        <div class="menu-bar-left">
-          <div class="menubar-content">
-            <div class="menubar-content-img">
-              <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ2VpMG44djBzcW5zMzVkdTJkaW42ZnB2dDd4OGNsMWc3bGg1MGEyZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/LkfPHO98dEkmOvebI5/giphy.gif" alt="">
-            </div>
-            <div class="menubar-items">HOME</div>
-          </div>
-          <div class="menubar-content">
-            <div class="menubar-content-img">
-              <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExeHZoMXZ1eWx6ZGt6YWNrM2MybWU0MDEyMWE4bXkzNnhyZzJwODhydiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/toXKzaJP3WIgM/giphy.gif" alt="">
-            </div>
-            <div class="menubar-items">WORK</div>
-          </div>
-          <div class="menubar-content">
-            <div class="menubar-content-img">
-              <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExNzVmNzY5a2R0N2tqd3p5azVhMXg5a3pveWx0aGdhMXJsdXRoZDg0biZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ga6Hw8za1s5mjVAv9k/giphy.gif" alt="">
-            </div>
-            <div class="menubar-items">SERVICES</div>
-          </div>
-          <div class="menubar-content">
-            <div class="menubar-content-img">
-              <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExb2hxdTE4Z3JkeTdhNWNmbXI1bGo1YjdxNWF6N2p2cDE4NXp0dDR2NSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/GHpM4erxFce7359ddC/giphy.gif" alt="">
-            </div>
-            <div class="menubar-items">APPROACH</div>
-          </div>
-        </div>
-        
-        <div class="menu-bar-right">
-          <div class="menubar-content">
-            <div class="menubar-content-img">
-              <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExaHoxa2t4NXB0ZHhzbHg5N3o0ZTJta2dpM3Y5cXpibngwc2Y2aDFsciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/Um79V2KjSctXy/200.webp" alt="">
-            </div>
-            <div class="menubar-items">STUDIO</div>
-          </div>
-          <div class="menubar-content">
-            <div class="menubar-content-img">
-              <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExaDI3eGFtM21yenM3aDV3MG02aGtpMmc0end4aHJuMG9idG80NTFocCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/igynXOiKs0J2ttjt6l/200.webp" alt="">
-            </div>
-            <div class="menubar-items">PLAN</div>
-          </div>
-          <div class="menubar-content">
-            <div class="menubar-content-img">
-              <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExajhqcnkwMnl0amFqemdqejU5YTJyMzB6YnZlbzdpMGd1cHNkb3Q4dCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/11tqljvNZyY3PW/200.webp" alt="">
-            </div>
-            <div class="menubar-items">NEWS</div>
-          </div>
-        </div>
-      </div>
+@font-face {
+  font-family: gt Pressura mono;
+  src: url("https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985/679cbd779f2ae36caa619a62_GT%20Pressura%20Mono%20Light%20Web.ttf");
+}
+@font-face {
+  font-family: MixtapeExtraCondensed;
+  src: url("https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985/68396a14a9b4604f87fdbba4_MixtapeExtraCondensed-ExtraBold.otf");
+}
+* {
+  padding: 0;
+  margin: 0;
+}
+body {
+  background-color: #e4e4e4;
+  transition: all 0.4s ease-in-out;
+}
 
-      <div class="hero-section">
-        <p>WE THINK CRAFT AND DESIGN</p>
-        <div class="cursor_follow_video_container">
-          <video
-            id="cursor_video"
-            src="https://cdn.prod.website-files.com/679cb9cacf00799ba4b4c985%2F68dfa4ffe42ad829f9d5bd31_Home-Hero-lightV5-transcode.mp4"
-            autoplay
-            muted
-            loop
-          ></video>
-        </div>
-      </div>
-      <div class="hero-section2"></div>
-    </div>
-    
-    <script src="script.js"></script>
-  </body>
-</html>
+/* Delete all other .nav-container, .nav-items, .nav-left, and .nav-right rules and just use this: */
+
+.nav-container {
+  /* The core flexbox layout */
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+
+  /* The spacing and positioning */
+  padding: 1.5rem 2rem;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  box-sizing: border-box;
+
+  /* Your old testing styles - currently disabled so they don't break the layout */
+  /* border: 1px solid red; */
+  /* height: 3rem; */
+  /* gap: 30rem; */
+}
+
+.nav-items {
+  /* The layout for the left and right groups */
+  display: flex;
+  align-items: center;
+  gap: 15vw;
+
+  /* The typography */
+  font-family: "gt Pressura mono", sans-serif;
+  font-weight: 400;
+  font-size: 14.4px;
+  line-height: 16px;
+  letter-spacing: 2px;
+  cursor: pointer;
+
+  /* Your old testing styles - currently disabled */
+  /* border: 2px solid black; */
+  /* justify-content: space-around; */
+  /* width: 100%; */
+  /* height: 100%; */
+}
+
+.dark-mode {
+  background-color: black;
+  color: #d3d3d3;
+}
+
+.hero-section1 {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-section1 p {
+  font-family: MixtapeExtraCondensed;
+  font-size: 13rem;
+  width: 60%;
+  text-align: center;
+  line-height: 0.8;
+  letter-spacing: -10px;
+}
+/* The Floating Video Box */
+.cursor-video-container {
+  position: absolute; 
+  width: 250px;
+  height: 350px;
+  border-radius: 10px;
+  overflow: hidden;
+  
+
+  pointer-events: none; 
+  
+  z-index: 50;
+  opacity: 0;
+  
+
+  transform: translate(5%, 5%); 
+  
+
+  transition: opacity 0.3s ease, top 0.1s linear, left 0.1s linear;
+}
+
+/* Makes sure the actual video fills the box perfectly */
+.cursor-video-container video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hero-section2 {
+  height: 100vh;
+  width: 100%;
+  z-index: 80;
+  background-color: black;
+}
+
+/* menu overlay */
+
+.menu-overlay{
+    height: 100vh;
+    width: 100%;
+    /* border: 2px solid white; */
+    /* position : absolute; */
+    background-color: #800000;
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    position: absolute;
+    gap: 35vh;
+    top: 0;
+    left: 0;
+    transform: translateY(-100%);
+    z-index: 90;
+    /* opacity: 0; */
+}
+
+.menu-overlay p{
+    font-size: 10rem;
+    font-family:MixtapeExtraCondensed ;
+    cursor: pointer;
+}
+.menu-overlay.show{
+    transform: translateY(0);
+}
+.menu-left{
+    /* border: 2px solid white; */
+    display: flex;
+    flex-direction: column;
+    /* justify-content: baseline;
+    align-items: center; */
+    position: relative;
+    line-height: 150px;
+    top: 3%;
+    left: 2%;
+}
+.menu-right{
+    /* border: 2px solid white; */
+    display: flex;
+    flex-direction: column;
+    /* justify-content: baseline;
+    align-items: center; */
+    position: relative;
+    top: 12%;
+    left:3%;
+    line-height: 150px;
+}
+
